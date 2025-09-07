@@ -1,0 +1,65 @@
+.wbsycf7-condition-add-group {
+    cursor: pointer;
+    user-select: none;
+    display: inline-block;
+}
+
+.wbsycf7-conditionGroup-row {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0;
+}
+
+.wbsycf7-conditionGroup-title-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.wbsycf7-conditionGroup-row {
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.wbsycf7-condition-show-hide {
+    width: 100px;
+}
+
+.wbsycf7-form-fields {
+    width: 300px;
+}
+
+.wbsycf7-condition-and-or {
+    width: 70px;
+}
+
+.wbsycf7-condition-actions {
+    flex-grow: 1;
+    display: flex;
+    justify-content: right;
+    gap: 10px;
+    align-items: center;
+}
+
+.wbsycf7-condition-actions > span {
+    cursor: pointer;
+}
+
+.wbsycf7-conditionGroup-item-row {
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin-top: 10px;
+}
+
+.wbsycf7-conditionGroup-item-row .wbsycf7-form-items-fields {
+    width: 35%;
+}
+
+.wbsycf7-conditionGroup-item-row .wbsycf7-condition-value {
+    width: 35%;
+}

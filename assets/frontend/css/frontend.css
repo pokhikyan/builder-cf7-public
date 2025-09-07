@@ -1,0 +1,17 @@
+.wblsform-row input { padding: 5px; border: 1px solid #ccc; }
+
+.wbsycf7-builder-preview .wbsycf7-page-and-images {
+    display: none;
+}
+
+.wbsycf7-builder-preview .wbsycf7-page-and-images:first-of-type {
+    display: block;
+}
+
+.wbsycf7-builder-preview .wbsycf7-page-and-images.wbsycf7-page-active {
+    display: block;
+}
+
+.wbsycf7-conditional-hidden {
+    display: none !important;
+}
